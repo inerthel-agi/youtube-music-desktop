@@ -161,4 +161,4 @@ and the Google session survive updates. `apps\hybrid` is a frozen GPUI experimen
 
 ## License
 
-MIT. See `LICENSE`.
+[MIT with the No Claude condition](LICENSE).
